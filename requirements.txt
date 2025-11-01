@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+pytest
+python-jose[cryptography]
+presidio-analyzer
+presidio-anonymizer
+spacy
+
